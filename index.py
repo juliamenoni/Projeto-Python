@@ -1,8 +1,17 @@
 import math
 import random
 
-numero = 25
+# --- Funcionalidade: Operações Matemáticas ---
 
-print("Raiz quadrada:", math.sqrt(numero))
-print("Potência:", math.pow(numero, 2))
-print("Número aleatório:", random.randint(1, 100))
+numero_decimal = 4.7
+base = 2
+expoente = 3
+
+# 1. math.ceil() - Arredonda para cima
+print(f"O número {numero_decimal} arredondado para cima é: {math.ceil(numero_decimal)}")
+
+# 2. math.pow() - Potenciação
+print(f"{base} elevado a {expoente} é: {math.pow(base, expoente)}")
+
+# 3. math.sqrt() - Raiz quadrada
+print(f"A raiz quadrada de 25 é: {math.sqrt(25)}")

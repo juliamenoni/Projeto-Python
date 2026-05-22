@@ -15,3 +15,7 @@ print(f"{base} elevado a {expoente} é: {math.pow(base, expoente)}")
 
 # 3. math.sqrt() - Raiz quadrada
 print(f"A raiz quadrada de 25 é: {math.sqrt(25)}")
+
+## --- Novas funcionalidades do python
+print("Fatorial:", math.factorial(5))
+print("Arredondamento:", math.ceil(4.3))
